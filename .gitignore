@@ -1,0 +1,8 @@
+.vscode/
+node_modules/
+**/node_modules
+**/.codebase
+**/.idea
+**/.vscode
+api-backend/src/main/resources/application.yml
+**/.env
